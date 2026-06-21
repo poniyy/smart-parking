@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Confirmation</title>
+
+<link rel="stylesheet"
+
+href="/static/style.css">
+
+</head>
+
+<body>
+
+<h1>Booking History</h1>
+
+<table>
+
+<tr>
+
+<th>User</th>
+
+<th>Slot</th>
+
+<th>Date</th>
+
+<th>Time</th>
+
+<th>Status</th>
+
+</tr>
+
+{% for booking in bookings %}
+
+<tr>
+
+<td>{{booking.username}}</td>
+
+<td>{{booking.slot_id}}</td>
+
+<td>{{booking.booking_date}}</td>
+
+<td>{{booking.booking_time}}</td>
+
+<td>{{booking.status}}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/booking">
+
+<button>
+
+Back
+
+</button>
+
+</a>
+
+</body>
+
+</html>

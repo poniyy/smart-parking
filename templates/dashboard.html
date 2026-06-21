@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Dashboard</title>
+
+<link rel="stylesheet"
+
+href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<h2>Welcome {{username}}</h2>
+
+<a href="/logout">Logout</a>
+
+</div>
+
+<h1>Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<h2>Available</h2>
+
+<h1>{{available}}</h1>
+
+</div>
+
+<div class="card">
+
+<h2>Occupied</h2>
+
+<h1>{{occupied}}</h1>
+
+</div>
+
+</div>
+
+<a href="/booking">
+
+<button>
+
+Go To Booking
+
+</button>
+
+</a>
+
+</body>
+
+</html>
